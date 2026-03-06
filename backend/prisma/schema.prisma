@@ -1,0 +1,17 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Student  {
+  id String @id @default(uuid())
+  courseName String
+  name String
+  age Int
+  isEnrolled Boolean
+  enrollmentDate DateTime?
+  createdAt DateTime @default(now())
+}
